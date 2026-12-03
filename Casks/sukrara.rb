@@ -2,7 +2,7 @@ cask "sukrara" do
   version "0.19.0"
   sha256 "e1219b058600a82135ecb264dda9065c9a661a5827214498c5e12759b778ef61"
 
-  url "https://github.com/mauriciabad/sukrara/releases/download/v#{version}/Sukrara-#{version}.dmg"
+  url "https://github.com/mauriciabad/sukrara/releases/download/mac-v#{version}/Sukrara-#{version}.dmg"
   name "Sukrara"
   desc "Live glucose from a Libre 3 wearer in the menu bar"
   homepage "https://sukrara.mauri.app/"
@@ -10,7 +10,7 @@ cask "sukrara" do
   # 0.x releases are GitHub prereleases, which the default GitHub strategies skip.
   livecheck do
     url :url
-    regex(/^v?(\d+(?:\.\d+)+)$/i)
+    regex(/^mac-v(\d+(?:\.\d+)+)$/i)
     strategy :github_releases do |json, regex|
       json.map do |release|
         next if release["draft"]
