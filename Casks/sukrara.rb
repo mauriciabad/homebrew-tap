@@ -1,6 +1,6 @@
 cask "sukrara" do
-  version "0.20.0"
-  sha256 "d99e3e0468aae6a057a02d519846b880f7f10db7062c416c0f6a338e7d9473cb"
+  version "0.21.0"
+  sha256 "9a3e7e91c438bcd8e3539f3203fdfee13aeed2011e45615269616e2da3861795"
 
   url "https://github.com/mauriciabad/sukrara/releases/download/mac-v#{version}/Sukrara-#{version}.dmg"
   name "Sukrara"
